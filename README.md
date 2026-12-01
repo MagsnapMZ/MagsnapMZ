@@ -12,6 +12,11 @@ Built by kitesurfers. Your DJI Osmo Nano or Insta360 GO 3 / GO 3S snaps straight
 - 🚀 Live on Kickstarter: [MagSnap Magnetic Tactical Sunglasses](https://www.kickstarter.com/projects/magsnap/magsnap-magnetic-tactical-sunglasses)
 - 📸 Instagram: [@MagSnapMe](https://www.instagram.com/magsnapme/)
 
+
+![MagSnap — kitesurfing with the camera snapped on](https://raw.githubusercontent.com/MagsnapMZ/magsnap/main/assets/site/hero-kitesurf.jpg)
+
+![Camera snaps onto the bridge magnet](https://raw.githubusercontent.com/MagsnapMZ/magsnap/main/assets/site/native-mount-poster.jpg)
+
 ## Repositories
 
 - **[magsnap](https://github.com/MagsnapMZ/magsnap)** — the MagSnap website prototype and open platform: frames, assets, Most Wanted, open challenges.
