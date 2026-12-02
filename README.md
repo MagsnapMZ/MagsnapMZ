@@ -1,3 +1,17 @@
+## 🏆 Reward System / 奖励制度
+
+**Good ideas earn glasses. 好点子换眼镜。**
+
+Help MagSnap sell more or get more famous — meet the bar and get a free pair of MagSnap glasses (Complete Kit, free worldwide shipping).
+
+**The bar — meet any one / 达标线（任一）:**
+- 💰 Sales / 销售：≥ $500 in new sales, or ≥ 5 new paid orders
+- 📣 Fame / 知名度：≥ 10,000 new views / exposure, or ≥ 1,000 new followers
+
+**How / 怎么参与：** Post your idea or method in [Issue #6](https://github.com/MagsnapMZ/magsnap/issues/6), tag it [MagSnap]. Adopted + hits the bar = we ship you a pair.
+
+---
+
 <p align="center">
   <img src="https://raw.githubusercontent.com/MagsnapMZ/magsnap/main/assets/site/panda-logo.jpg" alt="MagSnap panda" width="120">
 </p>
