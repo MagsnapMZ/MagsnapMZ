@@ -6,7 +6,7 @@ Help MagSnap sell more or get more famous — meet the bar and get a free pair o
 
 **The bar — meet any one / 达标线（任一）:**
 - 💰 Sales / 销售：≥ $500 in new sales, or ≥ 5 new paid orders
-- 📣 Fame / 知名度：≥ 10,000 new views / exposure, or ≥ 1,000 new followers
+- 📣 Fame / 知名度：≥ 100,000 new views / exposure, or ≥ 2,000 new followers
 
 **How / 怎么参与：** Post your idea or method in [Issue #6](https://github.com/MagsnapMZ/magsnap/issues/6), tag it [MagSnap]. Adopted + hits the bar = we ship you a pair.
 
