@@ -18,13 +18,13 @@ Help MagSnap sell more or get more famous — meet the bar and get a free pair o
 
 # MagSnap
 
-**Sunglasses your camera snaps onto. The open magnetic platform for your head.**
+**EDC glasses your camera snaps onto. Carry less. Capture more.**
 
-Built by kitesurfers. Your DJI Osmo Nano or Insta360 GO 3 / GO 3S snaps straight onto the frame — no adapter, hands-free POV.
+The first EDC glasses — born in kitesurfing, built for your EDC. The open magnetic platform for your head. Your DJI Osmo Nano or Insta360 GO 3 / GO 3S snaps straight onto the frame — no adapter, hands-free POV.
 
 - 🌐 Website / store: [magsnap.me](https://magsnap.me)
 - 🚀 Live on Kickstarter: [MagSnap Magnetic Tactical Sunglasses](https://www.kickstarter.com/projects/magsnap/magsnap-magnetic-tactical-sunglasses)
-- 📸 Instagram: [@MagSnapMe](https://www.instagram.com/magsnapme/)
+- 📸 Instagram: [@mzmagsnap](https://www.instagram.com/mzmagsnap/)
 
 
 ![MagSnap — kitesurfing with the camera snapped on](https://raw.githubusercontent.com/MagsnapMZ/magsnap/main/assets/site/hero-kitesurf.jpg)
@@ -33,7 +33,7 @@ Built by kitesurfers. Your DJI Osmo Nano or Insta360 GO 3 / GO 3S snaps straight
 
 ## Repositories
 
-- **[magsnap](https://github.com/MagsnapMZ/magsnap)** — the MagSnap website prototype and open platform: frames, assets, Most Wanted, open challenges.
+- **[magsnap](https://github.com/MagsnapMZ/magsnap)** — MagSnap EDC glasses and the open platform: frames, the EDC system, assets, Most Wanted, open challenges.
 - **[magsnap-ai-watchos](https://github.com/MagsnapMZ/magsnap-ai-watchos)** — MagSnap AI, the watch-first AI companion for Apple Watch. Voice first, one sentence, zero menus.
 
 ## Open platform
