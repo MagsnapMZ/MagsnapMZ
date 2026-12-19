@@ -41,3 +41,11 @@ The first EDC glasses — born in kitesurfing, built for your EDC. The open magn
 MagSnap publishes real problems and invites builders to solve them. Most Wanted #001: a waterproof 3+ hour wearable live-streaming system. Have a better idea? Open an issue in [magsnap](https://github.com/MagsnapMZ/magsnap).
 
 *Founder: MZ. MIT licensed — build with us.*
+
+
+---
+
+## 🤖 Grok Bot workflow / Grok Bot 玩法
+
+- **[grok-bot-maker-workflow](https://github.com/MagsnapMZ/grok-bot-maker-workflow)** — Real-world Grok Bot workflows for indie makers: token-saving rules, routine hygiene, Mac mini video pipeline, multi-bot coordination. 独立创客的 Grok Bot 实测玩法。
+- Try Grok Bot free for 2 weeks (referral link) / 通过邀请链接免费试用 Grok Bot 2 周（邀请链接）：https://grok.com/refer/bot?code=ZQ7FJDSEM3RE
